@@ -1,0 +1,9 @@
+# Mnova documents and generated output
+*.mnova
+*.tsv
+*.log
+*.xlsx
+
+# Local tool folder (report, logs, workbook, result copy)
+out/
+temp/
