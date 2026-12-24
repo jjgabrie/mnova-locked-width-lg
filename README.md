@@ -85,6 +85,14 @@ Each spectrum is written as a block (`header | region rows | blank row`) with co
 - `Area` uses `Peak.integralInPts` (matching Mnova's Line Fitting table).
 - `*Error` is left blank intentionally.
 
+Example excerpt (synthetic values; note the identical locked Width and L/G across spectra):
+
+| Spectrum | Region # | Name | From | To | Error | Peak # | ppm | Height | Width (Hz) | L/G | Area |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | Example substrate | 7.40 | 7.20 | | 1 | 7.31 | 1240 | 1.8 | 0.85 | 15230 |
+| 1 | 1 | Example substrate | 7.40 | 7.20 | | 2 | 7.28 | 860 | 1.8 | 0.85 | 10410 |
+| 2 | 1 | Example substrate | 7.40 | 7.20 | | 1 | 7.32 | 1180 | 1.8 | 0.85 | 14480 |
+
 ## How it works & validation
 
 1. Finds the first (or last) 1D spectrum with fit regions and records each line's shift, Width, and L/G.
